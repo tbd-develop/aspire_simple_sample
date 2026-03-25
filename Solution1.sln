@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AppHost1", "AppHost1\AppHost1.csproj", "{200BFF02-B852-4120-BDC6-6663285EDE20}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServiceDefaults1", "ServiceDefaults1\ServiceDefaults1.csproj", "{51F4AF56-FA91-4EC6-A231-9EFBC7CF2333}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebApplication1", "WebApplication1\WebApplication1.csproj", "{409F52AE-C94A-42A4-BBCE-351526B38E4F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{200BFF02-B852-4120-BDC6-6663285EDE20}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{200BFF02-B852-4120-BDC6-6663285EDE20}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{200BFF02-B852-4120-BDC6-6663285EDE20}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{200BFF02-B852-4120-BDC6-6663285EDE20}.Release|Any CPU.Build.0 = Release|Any CPU
+		{51F4AF56-FA91-4EC6-A231-9EFBC7CF2333}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{51F4AF56-FA91-4EC6-A231-9EFBC7CF2333}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{51F4AF56-FA91-4EC6-A231-9EFBC7CF2333}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{51F4AF56-FA91-4EC6-A231-9EFBC7CF2333}.Release|Any CPU.Build.0 = Release|Any CPU
+		{409F52AE-C94A-42A4-BBCE-351526B38E4F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{409F52AE-C94A-42A4-BBCE-351526B38E4F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{409F52AE-C94A-42A4-BBCE-351526B38E4F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{409F52AE-C94A-42A4-BBCE-351526B38E4F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
